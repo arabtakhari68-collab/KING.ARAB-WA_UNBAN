@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>راهنمای بازیابی واتساپ</title>
+<meta name="claude:search" content="ابزار فارسی برای آماده‌کردن متن درخواست به پشتیبانی واتساپ درباره حساب مسدود یا مشکل ورود. متن فارسی یا انگلیسی ساخته و کاپی می‌شود.">
+<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Noto+Kufi+Arabic:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#100a1f;--card:#1f1438;--ink:#f0eaff;--line:#4b3585;--acc:#a78bfa;--on:#170d30;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/2 'Noto Kufi Arabic',Tahoma,sans-serif}
+main{max-width:34rem;margin:auto;padding:1rem}
+h1{font-size:1.6rem;margin:.5rem 0}
+fieldset{border:0;padding:0;margin:1.2rem 0}
+legend,label.t{font-weight:700;display:block;margin-bottom:.4rem}
+.row{display:flex;flex-wrap:wrap;gap:.5rem}
+.row label{flex:1 1 8rem;border:1px solid var(--line);border-radius:8px;padding:.5rem .7rem;background:var(--card);cursor:pointer}
+input[type=tel],textarea{width:100%;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font:inherit;padding:.7rem}
+textarea{min-height:15rem}
+button,a.b{display:block;width:100%;text-align:center;border:0;border-radius:8px;padding:.8rem;margin:.6rem 0;font:700 1rem 'Noto Kufi Arabic',Tahoma,sans-serif;background:var(--acc);color:var(--on);text-decoration:none;cursor:pointer}
+a{color:var(--acc)}
+.note{border-inline-start:4px solid var(--acc);padding-inline-start:.8rem}
+fieldset,.box{background:var(--card);border:1px solid var(--line);border-inline-start:4px solid var(--acc);border-radius:16px;padding:1rem;margin:1rem 0}
+legend{float:right;width:100%;color:var(--acc)}legend+*{clear:both}
+.row label{background:var(--bg)}.row label:has(:checked){background:#0891b2;color:#fff;border-color:#22d3ee}
+header{text-align:center;border-top:4px solid #22d3ee;padding-top:.5rem}
+ol li{background:var(--card);border-radius:10px;padding:.5rem;margin:.5rem 0}
+select{width:100%;padding:.7rem;border-radius:8px;background:var(--bg);color:var(--ink);border:1px solid var(--line);font:inherit}
+.pink{background:#be185d;color:#fff}.cyan{background:#0e7490;color:#fff}.gray{background:#374151;color:#fff}
+h1,h2{font-family:Lalezar,Tahoma,sans-serif;font-weight:400;color:var(--acc)}h1{font-size:2rem}
+button,a.b{transition:transform .1s}button:active,a.b:active{transform:scale(.97)}
+:focus-visible{outline:3px solid #22d3ee}
+</style>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/js/brands.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/js/solid.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/js/fontawesome.min.js"></script>
+</head>
+<body>
+<main>
+<header><h1><i class="fa-brands fa-whatsapp"></i> ابزار پشتیبانی واتساپ</h1><p>ساخته‌شده توسط: <b>ریس عرب حک بزرگ</b></p></header>
+<div class="box"><i class="fa-solid fa-circle-info"></i> <b>چطور استفاده کنم؟</b><ol><li>نوع مشکل را انتخاب کنید.</li><li>نوع واتساپ را انتخاب کنید.</li><li>ایمیل پشتیبانی را انتخاب کنید.</li><li>شمارهٔ خودتان را با + وارد کنید.</li><li>زبان پیام را انتخاب کنید و اگر خواستید متن را تبدیل کنید.</li><li>پیام را کاپی یا ایمیل کنید.</li></ol></div>
+<p>مشکل حساب <b>خودتان</b> را انتخاب کنید تا متن درخواست آماده شود.</p>
+<fieldset><legend><i class="fa-solid fa-gear"></i> نوع مشکل</legend><div class="row">
+<label><input type="radio" name="p" value="ban" checked > <i class="fa-solid fa-ban"></i> حساب مسدود شده</label>
+<label><input type="radio" name="p" value="code" > <i class="fa-solid fa-key"></i> محدودیت دریافت کد</label>
+<label><input type="radio" name="p" value="login" > <i class="fa-solid fa-lock"></i> وارد حساب نمی‌شوم</label>
+</div></fieldset>
+<fieldset><legend><i class="fa-brands fa-whatsapp"></i> نوع واتساپ</legend><div class="row">
+<label><input type="radio" name="a" value="WhatsApp Messenger" checked> <i class="fa-brands fa-whatsapp"></i> عادی</label>
+<label><input type="radio" name="a" value="WhatsApp Business"> <i class="fa-solid fa-briefcase"></i> تجارتی (Business)</label>
+</div></fieldset>
+<div class="box"><label class="t" for="e"><i class="fa-solid fa-envelope"></i> ایمیل پشتیبانی</label><select id="e" dir="ltr"><option>support@support.whatsapp.com</option><option>android@support.whatsapp.com</option><option>smb_web@support.whatsapp.com</option></select><p><i class="fa-solid fa-triangle-exclamation"></i> واتساپ می‌گوید دیگر به ایمیل‌ها رسیدگی نمی‌کند. برای گرفتن جواب، متن را از داخل برنامه بفرستید.</p></div>
+<label class="t" for="n"><i class="fa-solid fa-phone"></i> شماره شما با کد کشور</label>
+<input type="tel" id="n" dir="ltr" placeholder="+93XXXXXXXXX">
+<fieldset><legend><i class="fa-solid fa-globe"></i> زبان پیام</legend><div class="row">
+<label><input type="radio" name="l" value="en" checked> <i class="fa-solid fa-language"></i> انگلیسی</label>
+<label><input type="radio" name="l" value="fa"> <i class="fa-solid fa-language"></i> فارسی</label>
+</div></fieldset>
+<label class="t" for="m"><i class="fa-solid fa-file-lines"></i> متن پیام (قابل ویرایش)</label>
+<textarea id="m" dir="auto"></textarea>
+<button type="button" id="x" class="pink"><i class="fa-solid fa-rotate"></i> تبدیل پیام</button>
+<button type="button" id="g" class="cyan"><i class="fa-solid fa-envelope"></i> ارسال با ایمیل</button>
+<button type="button" id="c"><i class="fa-solid fa-copy"></i> کاپی پیام</button>
+<button type="button" id="w" class="cyan"><i class="fa-brands fa-whatsapp"></i> باز کردن شماره در واتساپ</button>
+<button type="button" id="z" class="gray"><i class="fa-solid fa-trash"></i> پاک کردن شماره</button>
+<p id="s" role="status"></p>
+<p id="k"></p>
+<p class="note">کد ۶ رقمی یا رمز دو مرحله‌ای را به هیچ‌کس ندهید. اگر محدودیت کد دارید، تا پایان زمان‌سنج صبر کنید و پی‌درپی درخواست نکنید. این سایت وابسته به واتساپ نیست و رفع مسدودیت را تضمین نمی‌کند.</p>
+<section class="box" style="text-align:center">
+<h2><i class="fa-solid fa-address-book"></i> ارتباط با سازنده</h2>
+<p>ریس عرب حک بزرگ</p>
+<a class="b" style="background:#15803d;color:#fff" href="https://wa.me/93788866232" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> واتساپ: <bdi dir="ltr">+93788866232</bdi></a>
+<a class="b cyan" href="https://t.me/R4es_Ara3" target="_blank" rel="noopener"><i class="fa-brands fa-telegram"></i> تلگرام: <bdi dir="ltr">@R4es_Ara3</bdi></a>
+<a class="b pink" href="mailto:raes_arab030@gmail.com" target="_blank"><i class="fa-solid fa-envelope"></i> <bdi dir="ltr">raes_arab030@gmail.com</bdi></a>
+</section>
+</main>
+<script>
+const T={
+en:{ban:["My account has been banned","I believe this may be a mistake. Please review the ban. If something I did broke the rules, please tell me so I can avoid it."],
+code:["I cannot receive or request a verification code","I have reached the code request limit or the code does not arrive. Please advise me how to verify my number."],
+login:["I cannot log in to my account","Login is not available for my number. Please help me regain access."]},
+fa:{ban:["حساب من مسدود شده است","فکر می‌کنم این کار اشتباهی صورت گرفته است. لطفاً دوباره بررسی کنید. اگر قانونی را نقض کرده‌ام، لطفاً بگویید تا تکرار نشود."],
+code:["نمی‌توانم کد تأیید دریافت کنم","به محدودیت درخواست کد رسیده‌ام یا کد نمی‌رسد. لطفاً راهنمایی کنید چطور شماره‌ام را تأیید کنم."],
+login:["نمی‌توانم وارد حسابم شوم","ورود برای شماره من در دسترس نیست. لطفاً کمک کنید دوباره دسترسی پیدا کنم."]}};
+const v=k=>document.querySelector(`[name=${k}]:checked`).value,n=document.getElementById('n'),m=document.getElementById('m'),s=document.getElementById('s');
+let alt=false;
+function make(){
+const l=v('l'),[h,b]=T[l][v('p')],num=n.value.trim()||'+XXXXXXXXXXX';
+m.value=alt?(l=='en'?`Dear WhatsApp Team,\n\nI am writing about my number ${num} (${v('a')}). ${h}. ${b}\n\nKind regards.`:`تیم محترم واتساپ،\n\nدرباره شماره خودم ${num} (${v('a')}) می‌نویسم. ${h}. ${b}\n\nبا احترام.`):l=='en'?`Hello WhatsApp Support,\n\n${h}.\nNumber: ${num}\nApp: ${v('a')}\n\n${b}\n\nThank you.`:`سلام به تیم پشتیبانی واتساپ،\n\n${h}.\nشماره: ${num}\nبرنامه: ${v('a')}\n\n${b}\n\nتشکر.`;
+s.textContent='';}
+document.querySelectorAll('input').forEach(e=>e.addEventListener('input',make));
+document.getElementById('c').onclick=async()=>{
+try{await navigator.clipboard.writeText(m.value);s.textContent='متن کاپی شد.';}
+catch(e){m.select();s.textContent='متن انتخاب شد؛ آن را دستی کاپی کنید.';}};
+const $=i=>document.getElementById(i);
+$('x').onclick=()=>{alt=!alt;make()};
+$('g').onclick=()=>{const a=document.createElement('a');a.href=`mailto:${$('e').value}?subject=${encodeURIComponent('WhatsApp account help '+n.value)}&body=${encodeURIComponent(m.value)}`;a.target='_blank';a.click();s.textContent='اگر برنامه ایمیل باز نشد، پیام را کاپی کنید.'};
+$('w').onclick=()=>{const d=n.value.replace(/\D/g,'');if(!d){s.textContent='اول شماره را وارد کنید.';return}window.open('https://wa.me/'+d,'_blank')};
+$('z').onclick=()=>{n.value='';make()};
+make();
+function info(){const d=n.value.replace(/[\s-]/g,'');$('k').textContent=(d&&!/^\+\d{8,15}$/.test(d)?'⚠️ شماره را با + و کد کشور درست وارد کنید. ':'')+'تعداد حروف پیام: '+m.value.length}
+try{n.value=localStorage.getItem('num')||'';make()}catch(e){}
+document.addEventListener('input',()=>{info();try{localStorage.setItem('num',n.value)}catch(e){}});
+document.addEventListener('click',()=>{info();try{localStorage.setItem('num',n.value)}catch(e){}});
+info();
+</script>
+</body>
+</html>
